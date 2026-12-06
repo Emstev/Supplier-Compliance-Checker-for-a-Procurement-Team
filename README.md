@@ -11,6 +11,14 @@
 
 ![Architecture](architecture.png)
 
+![Architecture](QuickshipReport.png)
+
+![Architecture](BrightdeskFalseAlarm.png)
+
+![Architecture](BrightdeskAfterFix.png)
+
+![Architecture](Workflow.png)
+
 ---
 
 ## The problem
